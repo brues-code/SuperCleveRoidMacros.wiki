@@ -268,7 +268,7 @@ Modifiers are special keywords used inside `[...]` that change how the action is
 | Modifier | Description | Example |
 |----------|-------------|---------|
 | `mouseuse` | Auto-clicks the AOE targeting circle at the current cursor position | `/cast [mouseuse] Flamestrike` |
-| `@cursor` | Places a ground-target spell/item at the cursor via ClassicAPI (no reticle click) | `/cast [@cursor] Blizzard` |
+| `cursor` | Places a ground-target spell/item at the cursor via ClassicAPI (no reticle click) | `/cast [cursor] Blizzard` |
 
 ### mouseuse
 
@@ -280,12 +280,12 @@ When a spell or item brings up the ground-targeting circle (e.g., Flamestrike, B
 /cast [mouseuse,mod:shift] Blizzard; Frostbolt         -- Shift: Blizzard at cursor, otherwise Frostbolt
 ```
 
-### @cursor
+### cursor
 
-`[@cursor]` places a ground-target spell or on-use item at the cursor via ClassicAPI's engine-level placement (`C_Spell.CastAtCursor` / `C_Item.UseAtCursor`) — no reticle click is simulated, so there's no auto-attack side effect like `[mouseuse]` can have. For non-ground actions it falls back to a normal cast/use. Requires ClassicAPI.
+`[cursor]` places a ground-target spell or on-use item at the cursor via ClassicAPI's engine-level placement (`C_Spell.CastAtCursor` / `C_Item.UseAtCursor`) — no reticle click is simulated, so there's no auto-attack side effect like `[mouseuse]` can have. For non-ground actions it falls back to a normal cast/use. Requires ClassicAPI.
 
 ```lua
-/cast [@cursor] Blizzard                               -- Cast Blizzard at cursor
-/use [@cursor] Iron Grenade                            -- Throw Iron Grenade at cursor
-/cast [@cursor,mod:shift] Flamestrike; Fireball        -- Shift: Flamestrike at cursor, otherwise Fireball
+/cast [cursor] Blizzard                                -- Cast Blizzard at cursor
+/use [cursor] Iron Grenade                             -- Throw Iron Grenade at cursor
+/cast [cursor,mod:shift] Flamestrike; Fireball         -- Shift: Flamestrike at cursor, otherwise Fireball
 ```
