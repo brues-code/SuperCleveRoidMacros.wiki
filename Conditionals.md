@@ -268,6 +268,7 @@ Modifiers are special keywords used inside `[...]` that change how the action is
 | Modifier | Description | Example |
 |----------|-------------|---------|
 | `mouseuse` | Auto-clicks the AOE targeting circle at the current cursor position | `/cast [mouseuse] Flamestrike` |
+| `@cursor` | Places a ground-target spell/item at the cursor via ClassicAPI (no reticle click) | `/cast [@cursor] Blizzard` |
 
 ### mouseuse
 
