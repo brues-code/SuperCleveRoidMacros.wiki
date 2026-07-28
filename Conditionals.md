@@ -38,7 +38,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `mhimbue` | Main hand has temporary imbue | ✅ | ✅ | `[mhimbue:Instant_Poison<300]` `[mhimbue:>#5]` | |
 | `mod` | Modifier key held (`ctrl`/`alt`/`shift`, side-specific `lctrl`/`rctrl`/`lalt`/`ralt`/`lshift`/`rshift`; bare = any) | ✅ | ✅ | `[mod:alt/ctrl]` `[mod:lshift]` `[nomod:ralt]` | |
 | `mounted` | Player is mounted | ✅ | — | `[mounted]` `[nomounted]` | |
-| `moving` | Moving / speed % | ✅ | ✅ | `[moving]` `[moving:>100&<200]` | speed % |
+| `moving` | Moving / speed % | ✅ | ✅ | `[moving]` `[moving:>100&<200]` | |
 | `mybuff` | Player has buff (with time/stacks) | ✅ | ✅ | `[mybuff:Thorns<5]` `[nomybuff:MotW/GotW]` | |
 | `mybuffcapped` | Player buff bar full (32) | ✅ | — | `[nomybuffcapped]` | |
 | `mybuffcount` | Player buff slot count (32 max) | ✅ | ✅ | `[mybuffcount:>15]` `[nomybuffcount:>28]` | |
