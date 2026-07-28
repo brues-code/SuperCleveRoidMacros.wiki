@@ -29,6 +29,7 @@
 | `/equipmh` | ✅ | `/equipmh [nocombat] Dagger` | Equip to main hand |
 | `/equipoh` | ✅ | `/equipoh [nocombat] Dagger` | Equip to off hand |
 | `/equip11`-`14` | ✅ | `/equip13 [combat] Trinket` | Equip to ring/trinket slot |
+| `/equipset` | ✅ | `/equipset [combat] Raid; PvP` | Equip a saved equipment set by name (ClassicAPI) |
 | `/applymain` | ✅ | `/applymain [nomhimbue] Instant Poison` | Apply poison/oil to main hand |
 | `/applyoff` | ✅ | `/applyoff [noohimbue] Crippling Poison` | Apply poison/oil to off hand |
 | `/retarget` | — | `/retarget` | Clear invalid target, target nearest enemy |

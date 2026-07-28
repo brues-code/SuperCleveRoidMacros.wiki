@@ -24,6 +24,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `cooldown` | Spell/item CD remaining (ignores GCD) | ✅ | ✅ | `[cooldown:Sprint<5]` | | |
 | `druidmana` | Druid mana while shapeshifted | — | ✅ | `[druidmana:>=500]` | | |
 | `equipped` | Item or weapon type equipped | ✅ | ✅ | `[equipped:Daggers/Swords]` | | |
+| `equipset` | Saved equipment set is equipped (ClassicAPI) | ✅ | ✅ | `[equipset:Raid]` `[noequipset:PvP]` `[equipset:Raid/Farm]` | | |
 | `focus` | A focus is set (`/focus`, FOCUSTARGET keybind, or pfUI) | ✅ | — | `[focus]` `[nofocus]` | | |
 | `form` / `stance` | Shapeshift form or stance index | ✅ | ✅ | `[form:1/3]` `[stance:2]` | | |
 | `gcd` | GCD is active / time remaining | ✅ | ✅ | `[gcd]` `[gcd:<1]` | | |
