@@ -34,6 +34,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `keydown` | Key is currently held down | ✅ | ✅ | `[keydown:f]` `[keydown:space/enter]` | |
 | `known` | Spell/talent known (with rank) | ✅ | ✅ | `[known:Berserk]` `[known:Frostbolt>#2]` | |
 | `lastswing` | Player melee swing type/timing | ✅ | ✅ | `[lastswing:dodge]` `[lastswing:<2]` | |
+| `locked` | Spell-school interrupt lockout (Counterspell/Kick, ClassicAPI) | ✅ | ✅ | `[locked]` `[locked:frost]` `[nolocked:fire/frost]` | |
 | `mhenchant` | Main hand temp enchant by ID/name (ClassicAPI) | ✅ | — | `[mhenchant:Deadly_Poison]` `[mhenchant:2823/2824]` `[nomhenchant]` | |
 | `mhimbue` | Main hand has temporary imbue | ✅ | ✅ | `[mhimbue:Instant_Poison<300]` `[mhimbue:>#5]` | |
 | `mod` | Modifier key held (`ctrl`/`alt`/`shift`, side-specific `lctrl`/`rctrl`/`lalt`/`ralt`/`lshift`/`rshift`; bare = any) | ✅ | ✅ | `[mod:alt/ctrl]` `[mod:lshift]` `[nomod:ralt]` | |
