@@ -37,7 +37,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `lastswing` | Player melee swing type/timing | ✅ | ✅ | `[lastswing:dodge]` `[lastswing:<2]` | v2.24 | |
 | `mhenchant` | Main hand temp enchant by ID/name (ClassicAPI) | ✅ | — | `[mhenchant:Deadly_Poison]` `[mhenchant:2823/2824]` `[nomhenchant]` | | |
 | `mhimbue` | Main hand has temporary imbue | ✅ | ✅ | `[mhimbue:Instant_Poison<300]` `[mhimbue:>#5]` | | |
-| `mod` | Modifier key pressed | ✅ | ✅ | `[mod:alt/ctrl]` | | |
+| `mod` | Modifier key held (`ctrl`/`alt`/`shift`, side-specific `lctrl`/`rctrl`/`lalt`/`ralt`/`lshift`/`rshift`; bare = any) | ✅ | ✅ | `[mod:alt/ctrl]` `[mod:lshift]` `[nomod:ralt]` | | |
 | `mounted` | Player is mounted | ✅ | — | `[mounted]` `[nomounted]` | | |
 | `moving` | Moving / speed % | ✅ | ✅ | `[moving]` `[moving:>100&<200]` | | speed % |
 | `mybuff` | Player has buff (with time/stacks) | ✅ | ✅ | `[mybuff:Thorns<5]` `[nomybuff:MotW/GotW]` | | |
