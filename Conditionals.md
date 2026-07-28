@@ -23,7 +23,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `cooldown` | Spell/item CD remaining (ignores GCD) | ✅ | ✅ | `[cooldown:Sprint<5]` | |
 | `druidmana` | Druid mana while shapeshifted | — | ✅ | `[druidmana:>=500]` | |
 | `equipped` | Item or weapon type equipped | ✅ | ✅ | `[equipped:Daggers/Swords]` | |
-| `equipset` | Saved equipment set is equipped (ClassicAPI) | ✅ | ✅ | `[equipset:Raid]` `[noequipset:PvP]` `[equipset:Raid/Farm]` | |
+| `equipset` | Saved equipment set is equipped | ✅ | ✅ | `[equipset:Raid]` `[noequipset:PvP]` `[equipset:Raid/Farm]` | |
 | `focus` | A focus is set (`/focus`, FOCUSTARGET keybind, or pfUI) | ✅ | — | `[focus]` `[nofocus]` | |
 | `form` / `stance` | Shapeshift form or stance index | ✅ | ✅ | `[form:1/3]` `[stance:2]` | |
 | `gcd` | GCD is active / time remaining | ✅ | ✅ | `[gcd]` `[gcd:<1]` | |
@@ -34,8 +34,8 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `keydown` | Key is currently held down | ✅ | ✅ | `[keydown:f]` `[keydown:space/enter]` | |
 | `known` | Spell/talent known (with rank) | ✅ | ✅ | `[known:Berserk]` `[known:Frostbolt>#2]` | |
 | `lastswing` | Player melee swing type/timing | ✅ | ✅ | `[lastswing:dodge]` `[lastswing:<2]` | |
-| `locked` | Spell-school interrupt lockout (Counterspell/Kick, ClassicAPI) | ✅ | ✅ | `[locked]` `[locked:frost]` `[nolocked:fire/frost]` | |
-| `mhenchant` | Main hand temp enchant by ID/name (ClassicAPI) | ✅ | — | `[mhenchant:Deadly_Poison]` `[mhenchant:2823/2824]` `[nomhenchant]` | |
+| `locked` | Spell-school interrupt lockout (Counterspell/Kick) | ✅ | ✅ | `[locked]` `[locked:frost]` `[nolocked:fire/frost]` | |
+| `mhenchant` | Main hand temp enchant by ID/name | ✅ | — | `[mhenchant:Deadly_Poison]` `[mhenchant:2823/2824]` `[nomhenchant]` | |
 | `mhimbue` | Main hand has temporary imbue | ✅ | ✅ | `[mhimbue:Instant_Poison<300]` `[mhimbue:>#5]` | |
 | `mod` | Modifier key held (`ctrl`/`alt`/`shift`, side-specific `lctrl`/`rctrl`/`lalt`/`ralt`/`lshift`/`rshift`; bare = any) | ✅ | ✅ | `[mod:alt/ctrl]` `[mod:lshift]` `[nomod:ralt]` | |
 | `mounted` | Player is mounted | ✅ | — | `[mounted]` `[nomounted]` | |
@@ -60,7 +60,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `rangedclip` / `norangedclip` | Action cast will/won't clip ranged auto-shot | ✅ | — | `[norangedclip]` | SP_SwingTimer |
 | `rangedtimer` | Ranged swing timer % elapsed | ✅ | ✅ | `[rangedtimer:>80]` | SP_SwingTimer |
 | `notarget` | Player has no target | — | — | `[notarget]` | |
-| `ohenchant` | Off hand temp enchant by ID/name (ClassicAPI) | ✅ | — | `[ohenchant:Crippling_Poison]` `[noohenchant]` | |
+| `ohenchant` | Off hand temp enchant by ID/name | ✅ | — | `[ohenchant:Crippling_Poison]` `[noohenchant]` | |
 | `ohimbue` | Off hand has temporary imbue | ✅ | ✅ | `[noohimbue]` `[ohimbue:Crippling_Poison]` | |
 | `onswingpending` | On-swing spell pending | ✅ | — | `[onswingpending]` | |
 | `pet` | Has active pet (with family) | ✅ | ✅ | `[pet]` `[pet:Cat/Wolf]` | |
@@ -261,7 +261,7 @@ Modifiers are special keywords used inside `[...]` that change how the action is
 | Modifier | Description | Example |
 |----------|-------------|---------|
 | `mouseuse` | Auto-clicks the AOE targeting circle at the current cursor position | `/cast [mouseuse] Flamestrike` |
-| `cursor` | Places a ground-target spell/item at the cursor via ClassicAPI (no reticle click) | `/cast [cursor] Blizzard` |
+| `cursor` | Places a ground-target spell/item at the cursor (no reticle click) | `/cast [cursor] Blizzard` |
 
 ### mouseuse
 
