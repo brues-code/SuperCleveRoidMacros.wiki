@@ -65,7 +65,7 @@ Player: 32 buffs, 16 debuffs. NPCs: 16 debuff slots + 32 overflow = 48 total.
 
 ## Speed Reference
 
-For use with `[moving:>N]` (requires MonkeySpeed for exact speed values):
+For use with `[moving:>N]`, comparing speed as a percentage of normal run speed (7.0 yd/s = `100`):
 
 | Value | Meaning |
 |-------|---------|
