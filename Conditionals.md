@@ -31,6 +31,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `hastarget` | Player has a target | — | — | `[hastarget]` | |
 | `inbag` | Item exists in bags (with optional count) | ✅ | ✅ | `[inbag:Hearthstone]` `[noinbag:Soul_Shard]` `[inbag:Soul_Shard<12]` | |
 | `incominghit` | Incoming attack type/timing | ✅ | ✅ | `[incominghit:crushing]` `[noincominghit:crit]` | |
+| `indoors` | Player is under a WMO roof (building, cave, instance interior) | ✅ | — | `[indoors]` `[noindoors]` | |
 | `keydown` | Key is currently held down | ✅ | ✅ | `[keydown:f]` `[keydown:space/enter]` | |
 | `known` | Spell/talent known (with rank) | ✅ | ✅ | `[known:Berserk]` `[known:Frostbolt>#2]` | |
 | `lastswing` | Player melee swing type/timing | ✅ | ✅ | `[lastswing:dodge]` `[lastswing:<2]` | |
@@ -63,6 +64,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `ohenchant` | Off hand temp enchant by ID/name | ✅ | — | `[ohenchant:Crippling_Poison]` `[noohenchant]` | |
 | `ohimbue` | Off hand has temporary imbue | ✅ | ✅ | `[noohimbue]` `[ohimbue:Crippling_Poison]` | |
 | `onswingpending` | On-swing spell pending | ✅ | — | `[onswingpending]` | |
+| `outdoors` | Player is outdoors (open sky / not inside a WMO interior) | ✅ | — | `[outdoors]` `[nooutdoors]` | |
 | `pet` | Has active pet (with family) | ✅ | ✅ | `[pet]` `[pet:Cat/Wolf]` | |
 | `queuedspell` | Spell is queued | ✅ | ✅ | `[queuedspell]` `[queuedspell:Fireball]` | |
 | `reactive` | Reactive ability available (on bar) | ✅ | ✅ | `[reactive:Overpower]` | |
