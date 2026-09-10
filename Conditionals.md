@@ -57,6 +57,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `myrage` | Player rage % (specific slot, cross-form) | — | ✅ | `[myrage:>=50]` | |
 | `myrawhp` | Player raw HP value | — | ✅ | `[myrawhp:>1000]` | |
 | `myrawpower` | Player raw power value | — | ✅ | `[myrawpower:>=40]` | |
+| `myspellhaste` | Player spell haste % (0 = unhasted, negative = slowed) | — | ✅ | `[myspellhaste:>10]` `[myspellhaste:<0]` | |
 | `nextslamclip` / `nonextslamclip` | Instant now will/won't cause next Slam to clip | ✅ | — | `[nonextslamclip]` | SP_SwingTimer |
 | `rangedclip` / `norangedclip` | Action cast will/won't clip ranged auto-shot | ✅ | — | `[norangedclip]` | SP_SwingTimer |
 | `rangedtimer` | Ranged swing timer % elapsed | ✅ | ✅ | `[rangedtimer:>80]` | SP_SwingTimer |
@@ -82,6 +83,8 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `swingtimer` | Swing timer % elapsed | ✅ | ✅ | `[swingtimer:>80]` | SP_SwingTimer |
 | `usable` | Spell/item is usable now | ✅ | ✅ | `[usable:Overpower]` | |
 | `zone` | Current zone name | ✅ | ✅ | `[zone:Ironforge/Stormwind]` | |
+
+> **Note on `myspellhaste`:** the value is a percentage of cast-speed change, not a multiplier — `0` unhasted, positive when casts are sped up (Berserking, Mind Quickening Gem), negative while slowed (Curse of Tongues). A signed amount can't be written, so test for being slowed at all with `[myspellhaste:<0]` rather than a specific negative threshold.
 
 ## Target Conditionals (default @target)
 
