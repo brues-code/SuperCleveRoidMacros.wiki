@@ -2,27 +2,57 @@
 
 ## CC Types
 
-For use with `[cc]`, `[mycc]`, `[immune]` conditionals.
+For use with `[cc]` and `[mycc]`.
 
-| Type | Examples |
-|------|----------|
-| `stun` | Cheap Shot, Kidney Shot, HoJ, Bash, Gouge, Sap |
-| `fear` | Fear, Psychic Scream, Howl of Terror |
-| `root` | Entangling Roots, Frost Nova |
-| `snare` / `slow` | Hamstring, Wing Clip, Crippling Poison |
-| `sleep` | Hibernate, Wyvern Sting |
-| `charm` | Mind Control, Seduction |
-| `polymorph` | Polymorph (all variants) |
-| `banish` | Banish |
-| `horror` | Death Coil, Intimidating Shout |
-| `disorient` | Scatter Shot, Blind |
-| `silence` | Silence, Counterspell |
-| `disarm` | Disarm |
-| `daze` | Daze effects |
-| `freeze` | Freeze effects |
-| `shackle` | Shackle Undead |
+Each name is one exact 1.12 DBC mechanic, so `[cc:stun]` means Stun and nothing
+else. Names sharing a mechanic ID are aliases of each other.
 
-**Loss-of-control** (checked by bare `[cc]`): stun, fear, sleep, charm, polymorph, banish, horror, freeze, disorient, shackle
+| Mechanic | Type | Examples |
+|---:|------|----------|
+| 1 | `charm` | Mind Control, Seduction |
+| 2 | `disorient` / `disoriented` | Scatter Shot, Blind |
+| 3 | `disarm` | Disarm, Riposte disarm |
+| 4 | `distract` | Distract |
+| 5 | `fear` | Fear, Psychic Scream, Howl of Terror |
+| 6 | `fumble` / `grip` | Fumble effects |
+| 7 | `root` | Entangling Roots, Frost Nova |
+| 8 | `pacify` | Pacify effects |
+| 9 | `silence` | Silence, Kick, Counterspell |
+| 10 | `sleep` | Hibernate, Wyvern Sting |
+| 11 | `snare` / `slow` | Hamstring, Wing Clip, Crippling Poison |
+| 12 | `stun` | Cheap Shot, Kidney Shot, Hammer of Justice, Bash |
+| 13 | `freeze` | Frozen effects |
+| 14 | `knockout` | Gouge, Repentance |
+| 15 | `bleed` | Rend, Garrote, Deep Wounds |
+| 17 | `polymorph` | Polymorph (all variants) |
+| 18 | `banish` | Banish |
+| 20 | `shackle` | Shackle Undead |
+| 23 | `turn` | Turn effects |
+| 24 | `horror` | Death Coil, Intimidating Shout |
+| 26 | `interrupt` | Interrupt mechanic |
+| 27 | `daze` | Daze effects |
+| 30 | `sap` | Sap |
+
+**Loss-of-control** (what bare `[cc]` and `[cc:any]` match): charm, disorient,
+fear, root, sleep, stun, freeze, knockout, polymorph, banish, shackle, horror,
+sap.
+
+> **Changed:** `stun` previously also matched Gouge and Sap. Each is now its own
+> type. For the old behavior use `[cc:stun/knockout/sap]`, or bare `[cc]`, which
+> covers all three.
+
+### CC types for `[immune]`
+
+`[immune]` / `[noimmune]` and the `ccimmune` commands accept this subset — the
+mechanics NPCs are actually tracked as immune to:
+
+`stun`, `freeze`, `knockout`, `sap`, `fear`, `root`, `silence`, `sleep`,
+`charm`, `polymorph`, `banish`, `shackle`, `horror`, `disorient`, `daze`,
+`snare`
+
+`incap`, `incapacitate` and `incapacitated` are accepted as aliases of
+`knockout`. `bleed` immunity is a damage school rather than a CC mechanic — see
+below.
 
 ## Damage Schools
 

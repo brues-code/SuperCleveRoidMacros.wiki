@@ -15,7 +15,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | Conditional | Description | No | Multi | Example | Addon |
 |-------------|-------------|:--:|:-----:|---------|-------|
 | `bg` | Player is in an active battleground | ✅ | — | `[bg]` `[nobg]` | |
-| `button` | Mouse button held (1=Left, 2=Right, 3=Middle, 4/5=extra; bare = any) | ✅ | ✅ | `[button:1]` `[button:1/2]` `[nobutton]` | |
+| `button` | Button that invoked the action (1=Left, 2=Right, 3=Middle, 4/5=extra; bare = invoked by a click) | ✅ | ✅ | `[button:2]` `[button:1/2]` `[nobutton]` | |
 | `cdgcd` | Spell/item CD remaining (includes GCD) | ✅ | ✅ | `[cdgcd:Sprint>0]` | |
 | `channeled` | Player is channeling | ✅ | ✅ | `[channeled]` `[channeled:Arcane_Missiles]` | |
 | `checkcasting` | True if NOT casting (specific spell) | — | ✅ | `[checkcasting]` `[checkcasting:Frostbolt]` | |
@@ -91,6 +91,8 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 
 > **Note on `myspellhaste`:** the value is a percentage of cast-speed change, not a multiplier — `0` unhasted, positive when casts are sped up (Berserking, Mind Quickening Gem), negative while slowed (Curse of Tongues). A signed amount can't be written, so test for being slowed at all with `[myspellhaste:<0]` rather than a specific negative threshold.
 
+> **Note on `button`:** this is the button that *invoked* the action, not one held down as a modifier — the same meaning it has on retail. A keybind press activates through the left-click path and so counts as button 1: `[button:1]` passes for a keybind and a left-click alike, while `[button:2] Rejuvenation; Regrowth` casts Regrowth from a keybind and Rejuvenation only from an actual right-click. Because the answer is a property of the activation rather than a live state, the icon does not change as you hold a mouse button — it shows whatever button 1 resolves to. For "hold something to change the spell", use `[mod:]`. Bare `[button]` / `[nobutton]` are an extension retail has no equivalent for: they ask whether a click drove the action at all, making `[nobutton]` the "activated by a keybind" test.
+
 > **Note on `totem`:** an empty slot counts as having no time left, the same way a missing buff does for `[mybuff:X<5]`. So `[totem:Searing_Totem<5]` is true both while the totem is expiring *and* while it is absent, which makes `/cast [totem:Searing_Totem<5] Searing Totem` a complete recast macro on its own — no `[nototem]` needed. Bare `[totem]` takes the action as its argument (again like `[mybuff]`), so `/cast [nototem] Searing Totem` is the drop-if-missing form. A totem is either up or it isn't, so stack comparisons read `1` when out: `[totem:fire#1]`. Only your own totems are tracked — another shaman's are invisible — and a totem that is *killed* can read as still up for up to a quarter second, where one that expires on its timer is exact. See [[Reference Tables]] for the slots.
 
 ## Target Conditionals (default @target)
@@ -98,6 +100,8 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 These default to checking the current target. Most can be redirected with `@unit` (e.g., `[@focus,hp:<30]`, `[@mouseover,exists]`).
 
 > **Note on `mana`/`rage`/`energy` for other units:** these read a *specific* power slot rather than the unit's primary power, so they work regardless of form (a druid's mana in Cat Form, etc.). For units other than the player, vanilla only broadcasts the unit's *active* power, so a non-primary slot may read stale/empty — a unit with no such pool fails the check. The reliable case is reading the slot that *is* that unit's primary power (e.g. `[@target,mana:<15]` on a caster to catch it near OOM).
+
+> **Note on `cc` (and `mycc`):** each CC type is one exact 1.12 DBC mechanic, so `[cc:stun]` is Stun alone — Gouge is `knockout` and Sap is `sap`, both their own types. `stun` used to cover all three; write `[cc:stun/knockout/sap]` for that, or use bare `[cc]`, which matches any loss-of-control mechanic and so covers all three already. Naming a mechanic that isn't crowd control at all (`bleed`, `disarm`, `interrupt`) still works as a plain "does this effect exist on the unit" test, it just isn't part of what bare `[cc]` looks at. See [[Reference Tables]] for every type and which ones `[immune]` accepts.
 
 | Conditional | Description | No | Multi | Example | Addon |
 |-------------|-------------|:--:|:-----:|---------|-------|
