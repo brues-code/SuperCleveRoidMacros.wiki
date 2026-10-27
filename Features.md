@@ -26,7 +26,7 @@ Auto-learns debuff durations from your casts. 335+ spells pre-configured.
 
 ## Ranged Clip Prevention
 
-Prevents cast-time spells from delaying your next ranged auto-shot. Requires SP_SwingTimer.
+Prevents cast-time spells from delaying your next ranged auto-shot, using the attack timers from ClassicAPI.
 
 ```lua
 /cast [norangedclip] Aimed Shot    -- Only cast if it won't clip auto-shot

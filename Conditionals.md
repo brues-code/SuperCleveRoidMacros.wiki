@@ -60,9 +60,9 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `myrawhp` | Player raw HP value | — | ✅ | `[myrawhp:>1000]` | |
 | `myrawpower` | Player raw power value | — | ✅ | `[myrawpower:>=40]` | |
 | `myspellhaste` | Player spell haste % (0 = unhasted, negative = slowed) | — | ✅ | `[myspellhaste:>10]` `[myspellhaste:<0]` | |
-| `nextslamclip` / `nonextslamclip` | Instant now will/won't cause next Slam to clip | ✅ | — | `[nonextslamclip]` | SP_SwingTimer |
-| `rangedclip` / `norangedclip` | Action cast will/won't clip ranged auto-shot | ✅ | — | `[norangedclip]` | SP_SwingTimer |
-| `rangedtimer` | Ranged swing timer % elapsed | ✅ | ✅ | `[rangedtimer:>80]` | SP_SwingTimer |
+| `nextslamclip` / `nonextslamclip` | Instant now will/won't cause next Slam to clip | ✅ | — | `[nonextslamclip]` | |
+| `rangedclip` / `norangedclip` | Action cast will/won't clip ranged auto-shot | ✅ | — | `[norangedclip]` | |
+| `rangedtimer` | Ranged swing timer % elapsed | ✅ | ✅ | `[rangedtimer:>80]` | |
 | `notarget` | Player has no target | — | — | `[notarget]` | |
 | `ohenchant` | Off hand temp enchant by ID/name | ✅ | — | `[ohenchant:Crippling_Poison]` `[noohenchant]` | |
 | `ohimbue` | Off hand has temporary imbue | ✅ | ✅ | `[noohimbue]` `[ohimbue:Crippling_Poison]` | |
@@ -74,17 +74,17 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `reactive` | Reactive ability available (on bar) | ✅ | ✅ | `[reactive:Overpower]` | |
 | `resting` | In rest area | ✅ | — | `[resting]` | |
 | `rooted` | Player is rooted | ✅ | — | `[rooted]` `[norooted]` | |
-| `rtimer` | Alias for rangedtimer | ✅ | ✅ | `[rtimer:<15]` | SP_SwingTimer |
+| `rtimer` | Alias for rangedtimer | ✅ | ✅ | `[rtimer:<15]` | |
 | `selfcasting` | Player is casting or channeling | ✅ | ✅ | `[selfcasting]` `[noselfcasting:Hearthstone]` | |
 | `set` | Equipped piece count of a named item set (name or ItemSet ID) | ✅ | ✅ | `[set:Judgement_Battlegear>=3]` `[set:Nightslayer]` | |
-| `slamclip` / `noslamclip` | Slam now will/won't clip auto-attack | ✅ | — | `[noslamclip]` | SP_SwingTimer |
+| `slamclip` / `noslamclip` | Slam now will/won't clip auto-attack | ✅ | — | `[noslamclip]` | |
 | `spellcasttime` | Spell cast time from tooltip (real-time) | ✅ | ✅ | `[spellcasttime:>1.5]` `[spellcasttime:Frostbolt<2]` | |
 | `standing` / `sitting` | Player is standing / seated (sit, chair, sleep, kneel) | — | — | `[standing]` `[sitting]` | |
 | `stat` | Player stat value | ✅ | ✅ | `[stat:agi>100]` `[stat:ap>1000]` | |
 | `stealth` | In stealth (Rogue/Druid) | ✅ | — | `[stealth]` | |
-| `stimer` | Alias for swingtimer | ✅ | ✅ | `[stimer:<15]` | SP_SwingTimer |
+| `stimer` | Alias for swingtimer | ✅ | ✅ | `[stimer:<15]` | |
 | `swimming` | Swimming (Druid only) | ✅ | — | `[swimming]` | |
-| `swingtimer` | Swing timer % elapsed | ✅ | ✅ | `[swingtimer:>80]` | SP_SwingTimer |
+| `swingtimer` | Swing timer % elapsed | ✅ | ✅ | `[swingtimer:>80]` | |
 | `totem` | Player's own totem is out, by element or name (with time left) | ✅ | ✅ | `[totem:fire]` `[totem:Searing_Totem<5]` `[nototem:water]` | |
 | `usable` | Spell/item is usable now | ✅ | ✅ | `[usable:Overpower]` | |
 | `zone` | Current zone name | ✅ | ✅ | `[zone:Ironforge/Stormwind]` | |
@@ -182,7 +182,7 @@ Shorter spellings for the most-used conditionals, to fit more into the 261-chara
 | `melee` | `meleerange` | `ic` | `combat` |
 | `mv` | `moving` | `ooc` | `nocombat` |
 
-`ic` / `ooc` are the one pair that isn't a `no` prefix: `[ic]` is `[combat]` and `[ooc]` is `[nocombat]`, so there is no `noic` or `noooc`. `stimer` and `rtimer` are the same idea for `swingtimer` / `rangedtimer` (listed in the tables above with their addon requirement).
+`ic` / `ooc` are the one pair that isn't a `no` prefix: `[ic]` is `[combat]` and `[ooc]` is `[nocombat]`, so there is no `noic` or `noooc`. `stimer` and `rtimer` are the same idea for `swingtimer` / `rangedtimer`.
 
 ## Extended Unit Tokens (Nampower v2.41+)
 

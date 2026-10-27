@@ -12,7 +12,6 @@ Blizzard, [pfUI](https://github.com/me0wg4ming/pfUI), Bongos, Discord Action Bar
 
 | Addon | Conditional/Command | Notes |
 |-------|---------------------|-------|
-| [SP_SwingTimer](https://github.com/jrc13245/SP_SwingTimer) | `[swingtimer:>80]`, `[rangedtimer:>80]`, `[noslamclip]`, `[norangedclip]` | Melee/ranged swing % elapsed, slam/ranged clip prevention |
 | [TWThreat](https://github.com/MarcelineVQ/TWThreat) | `[threat:>90]` | Elite targets in party/raid only |
 | [TimeToKill](https://github.com/jrc13245/TimeToKill) | `[ttk:<10]`, `[tte:<5]` | Time to kill/execute |
 | [QuickHeal](https://github.com/jrc13245/QuickHeal) | `/quickheal`, `/qh` | Smart healing |
