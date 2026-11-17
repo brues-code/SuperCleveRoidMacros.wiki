@@ -8,7 +8,7 @@
 - **Conditionals** in `[]` brackets, space or comma separated
 - **Arguments** use colon: `[mod:alt]`, `[hp:>50]`
 - **Negation** with `no` prefix: `[nobuff]`, `[nomod:alt]`
-- **Target** with `@`: `[@mouseover,help]`, `[@party1,hp:<50]`, `[@targetowner,help]` (v2.41+)
+- **Target** with `@`: `[@mouseover,help]`, `[@party1,hp:<50]`, `[@targetowner,help]` (v2.41+), a character name `[@Bob,help]`; `target=unit` works too
 - **Spell names** with spaces: `"Mark of the Wild"` or `Mark_of_the_Wild`
 
 ## Multi-Value Logic

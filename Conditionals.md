@@ -205,6 +205,18 @@ With Nampower v2.41+, all `[@unit]` redirects support additional token formats b
 /cast [@party1pet,exists] Mend Pet          -- Heal party1's pet if it exists
 ```
 
+## Targeting by Name
+
+`@unit` also takes a character name or a raid mark name. `target=unit` is the same as `@unit`.
+
+```lua
+/cast [@Bob,nobuff:"Blessing of Wisdom"] Blessing of Wisdom
+/cast [target=Bob,hp:<50] Flash of Light
+/cast [@skull,harm] Polymorph               -- skull/cross/square/moon/triangle/diamond/circle/star
+```
+
+The name must match the whole character name, and the character must be near you: in your group, or loaded around you. The addon finds the character again every time the macro runs, so it does not matter which party or raid slot they are in. If nobody with that name is found, the clause fails and the macro goes on to the next one, the same as `@focus` with no focus.
+
 ## Multi-Unit Count Mode
 
 Range and position conditionals (`meleerange`, `behind`, `facing`, `insight`, `inrange`, `outrange`, `distance`) support counting enemies when given an operator + number. Requires UnitXP_SP3. Operators: `>`, `<`, `>=`, `<=`, `=`, `~=`
