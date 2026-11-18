@@ -18,7 +18,6 @@ Enhanced macro addon for World of Warcraft 1.12.1 (Vanilla/Turtle WoW) with dyna
 ## Known Issues
 
 - Unique macro names required (no blanks, duplicates, or spell names)
-- Reactive abilities must be on action bars for detection
 - Debuff time-left conditionals only work on own debuffs unless pfUI libdebuff or Cursive has data
 - Macro line length: 261 characters max (MacroLengthWarn extension prevents crashes)
 

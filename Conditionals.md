@@ -71,7 +71,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `pet` | Has active pet (with family) | ✅ | ✅ | `[pet]` `[pet:Cat/Wolf]` | |
 | `pethappiness` | Hunter pet happiness (`unhappy`/`content`/`happy`, or 1-3) | ✅ | ✅ | `[pethappiness:happy]` `[pethappiness:content/happy]` | |
 | `queuedspell` | Spell is queued | ✅ | ✅ | `[queuedspell]` `[queuedspell:Fireball]` | |
-| `reactive` | Reactive ability available (on bar) | ✅ | ✅ | `[reactive:Overpower]` | |
+| `reactive` | Reactive ability's proc window is open (Overpower after a dodge, Revenge after a block), in any stance; Overpower counts only on the unit that dodged | ✅ | ✅ | `[reactive:Overpower]` | |
 | `resting` | In rest area | ✅ | — | `[resting]` | |
 | `rooted` | Player is rooted | ✅ | — | `[rooted]` `[norooted]` | |
 | `rtimer` | Alias for rangedtimer | ✅ | ✅ | `[rtimer:<15]` | |
