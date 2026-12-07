@@ -89,6 +89,20 @@ For use with `[stat]` conditional.
 | Defense | `armor`, `defense` |
 | Resistances | `arcane_res`, `fire_res`, `frost_res`, `nature_res`, `shadow_res` |
 
+## Weapon Types
+
+For use with `[equipped]`, `[noequipped]`. Names are case-sensitive. Any other value is matched as an item name or ID (`[equipped:Ashkandi]`).
+
+| Slot | Names |
+|------|-------|
+| Main hand | `Daggers`, `Fists`, `Axes`, `Swords`, `Maces`, `Staves`, `Polearms`, `FishingPoles` |
+| Main hand, by handedness | `1HAxes`, `2HAxes`, `1HSwords`, `2HSwords`, `1HMaces`, `2HMaces` |
+| Main hand, any weapon | `1H`, `2H` |
+| Off hand | `Daggers2`, `Fists2`, `Axes2`, `Swords2`, `Maces2`, `Shields` |
+| Ranged | `Guns`, `Crossbows`, `Bows`, `Thrown`, `Wands` |
+
+`Axes`, `Swords` and `Maces` match the one-handed and two-handed kinds alike. `2H` covers two-handed axes, maces and swords, staves, polearms and fishing poles.
+
 ## Totem Slots
 
 For use with `[totem]`, `[nototem]`. Name a slot by element or by index, or name the totem itself (`[totem:Searing_Totem]`).
