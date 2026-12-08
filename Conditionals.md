@@ -31,7 +31,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `gcd` | GCD is active / time remaining | ✅ | ✅ | `[gcd]` `[gcd:<1]` | |
 | `group` | Player is in group type | ✅ | ✅ | `[group:party/raid]` | |
 | `hastarget` | Player has a target | — | — | `[hastarget]` | |
-| `inbag` | Item exists in bags (with optional count) | ✅ | ✅ | `[inbag:Hearthstone]` `[noinbag:Soul_Shard]` `[inbag:Soul_Shard<12]` | |
+| `inbag` | Item is carried: bags, equipped or keyring (with optional count) | ✅ | ✅ | `[inbag:Hearthstone]` `[noinbag:Soul_Shard]` `[inbag:Soul_Shard<12]` | |
 | `incominghit` | Incoming attack type/timing | ✅ | ✅ | `[incominghit:crushing]` `[noincominghit:crit]` | |
 | `indoors` | Player is under a WMO roof (building, cave, instance interior) | ✅ | — | `[indoors]` `[noindoors]` | |
 | `keydown` | Key is currently held down | ✅ | ✅ | `[keydown:f]` `[keydown:space/enter]` | |
