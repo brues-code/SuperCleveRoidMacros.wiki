@@ -37,8 +37,6 @@
 | `/runmacro` | — | `/runmacro MyMacro` | Execute macro by name |
 | `/rl` | — | `/rl` | Reload UI |
 | `/macrocheck` | — | `/macrocheck all` | Validate macro syntax (see [Features](Features#macro-syntax-checker)) |
-| `/clearequipqueue` | — | `/clearequipqueue` | Clear equipment swap queue |
-| `/equipqueuestatus` | — | `/equipqueuestatus` | Show equipment queue status |
 
 > **Note on `/stopchanneling`:** unlike `/stopcasting`, which drops a channel instantly and loses the tick in progress, this waits for the current tick to land — so a Mind Flay or Arcane Missiles tick already paid for still lands before the channel ends. It needs Nampower v2.18+ *and* Nampower's `NP_QueueChannelingSpells` setting enabled; with either missing the command explains itself in chat once per session rather than failing silently.
 
