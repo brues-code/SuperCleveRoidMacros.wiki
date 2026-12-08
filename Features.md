@@ -2,7 +2,7 @@
 
 ## Debuff Timer System
 
-Auto-learns debuff durations from your casts. 335+ spells pre-configured.
+Debuff presence, stacks and time left come from ClassicAPI's aura data, with durations as the server applied them (talents and gear included).
 
 ```lua
 /cast [nodebuff:Moonfire] Moonfire   -- Apply if missing
@@ -17,12 +17,14 @@ Auto-learns debuff durations from your casts. 335+ spells pre-configured.
 ```
 
 **Notes:**
-- Existence checks (`[nodebuff]`, `[debuff]`) detect ANY debuff on target
-- Time-remaining checks (`[debuff:X<5]`) use internal tracking from your casts
+- On another unit, a personal debuff (Rend, Rake, Corruption) counts only when you or your pet cast it. Another player's copy is ignored, so `[debuff:Rend<3]` refreshes your Rend even when a second warrior's is up
+- Shared debuffs (Sunder, Faerie Fire, Judgements) count from any source
+- A missing debuff counts as 0 seconds left on another unit, so `[debuff:X<5]` also covers "apply"
+- A debuff applied before you logged in or reloaded has no known time left and counts as 0 seconds
+- `[nodebuff]` treats a debuff you are casting or have queued as present, so spamming the macro does not apply it twice
 - Stack checks (`[debuff:Fire_Vulnerability<#5]`) check debuff stack count
 - Rank-specific checks (`[debuff:Moonfire(Rank_10)]`) match only the specified rank
-- Shared debuffs (Sunder, Faerie Fire) are detected from any source
-- [Cursive](https://github.com/pepopo978/Cursive) provides GUID-based tracking with better accuracy (handles target switching, pending casts, debuff cap)
+- `[cursive]`/`[nocursive]` are older names for `[debuff]`/`[nodebuff]` and behave the same
 
 ## Ranged Clip Prevention
 

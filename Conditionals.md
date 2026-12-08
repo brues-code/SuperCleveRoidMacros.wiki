@@ -117,7 +117,7 @@ These default to checking the current target. Most can be redirected with `@unit
 | `channeltime` | Target channel time remaining (seconds) | ✅ | ✅ | `[channeltime:<0.5]` | |
 | `class` | Target class (players only) | ✅ | ✅ | `[class:Warrior/Priest]` | |
 | `curse` | Target has a Curse debuff | ✅ | — | `[curse]` `[@focus,curse]` | |
-| `cursive` | GUID-based debuff tracking (time remaining) | ✅ | ✅ | `[cursive:Rake<3]` `[nocursive:Rip]` | Cursive |
+| `cursive` | Older name for `debuff` | ✅ | ✅ | `[cursive:Rake<3]` `[nocursive:Rip]` | |
 | `dead` | Unit is dead | ✅ | — | `[dead]` | |
 | `debuff` | Target has debuff (with time/stacks/rank) | ✅ | ✅ | `[debuff:Moonfire<4]` `[nodebuff:Rake]` `[debuff:Moonfire(Rank_10)]` | |
 | `debuffcapped` | Target debuff bar full | ✅ | — | `[nodebuffcapped]` | |
