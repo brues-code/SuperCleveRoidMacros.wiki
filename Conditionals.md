@@ -78,6 +78,7 @@ These always evaluate against the player. Cannot be redirected with `@unit`.
 | `selfcasting` | Player is casting or channeling | ✅ | ✅ | `[selfcasting]` `[noselfcasting:Hearthstone]` | |
 | `set` | Equipped piece count of a named item set (name or ItemSet ID) | ✅ | ✅ | `[set:Judgement_Battlegear>=3]` `[set:Nightslayer]` | |
 | `slamclip` / `noslamclip` | Slam now will/won't clip auto-attack | ✅ | — | `[noslamclip]` | |
+| `slamdelay` | Seconds a Slam cast now would delay the auto-attack (0 = no clip) | ✅ | ✅ | `[slamdelay:<=0.5]` | |
 | `spellcasttime` | Spell cast time from tooltip (real-time) | ✅ | ✅ | `[spellcasttime:>1.5]` `[spellcasttime:Frostbolt<2]` | |
 | `standing` / `sitting` | Player is standing / seated (sit, chair, sleep, kneel) | — | — | `[standing]` `[sitting]` | |
 | `stat` | Player stat value | ✅ | ✅ | `[stat:agi>100]` `[stat:ap>1000]` | |
